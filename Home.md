@@ -1,0 +1,1 @@
+my wiki for when i want to remember something cause school is pain
